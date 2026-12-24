@@ -1,0 +1,15 @@
+node_modules/
+dist/
+client/dist/
+server/dist/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+server/data/
+.pglite/
+pnpm-lock.yaml
+pnpm-workspace.yaml
+*.tsbuildinfo

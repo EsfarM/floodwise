@@ -1,0 +1,38 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: floodwise-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-floodwise}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-floodwise}
+      POSTGRES_DB: ${POSTGRES_DB:-floodwise}
+    ports:
+      - "5432:5432"
+    volumes:
+      - floodwise_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-floodwise} -d ${POSTGRES_DB:-floodwise}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: floodwise-app
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      PORT: 8080
+      DATABASE_URL: postgresql://${POSTGRES_USER:-floodwise}:${POSTGRES_PASSWORD:-floodwise}@postgres:5432/${POSTGRES_DB:-floodwise}
+      JWT_SECRET: ${JWT_SECRET:-floodwise-local-docker-jwt-secret-change-in-prod}
+      COOKIE_SECURE: "false"
+      EXTERNAL_API_TIMEOUT_MS: 6500
+    ports:
+      - "8080:8080"
+
+volumes:
+  floodwise_pgdata:
