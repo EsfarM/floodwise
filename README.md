@@ -2,13 +2,15 @@
 
 **Know your home's flood risk, elevation, and estimated insurance cost in seconds.**
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20FloodWise-10B981?style=for-the-badge&logo=googlecloud&logoColor=white)](https://floodwise-1091879164591.us-east1.run.app/)
 [![CI](https://github.com/EsfarM/floodwise/actions/workflows/ci.yml/badge.svg)](https://github.com/EsfarM/floodwise/actions/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Docker](https://img.shields.io/badge/Docker-Cloud%20Run%20Ready-2496ED?logo=docker&logoColor=white)](./Dockerfile)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981.svg)](./LICENSE)
 
-> **Live Demo:** `[https://floodwise-demo.run.app](https://floodwise-1091879164591.us-east1.run.app/)`
-> Click **Try Demo Account** on the login screen or header to jump directly into a pre-seeded homeowner portfolio with 5 US properties spanning High (`AE`), Moderate (`X500`), and Low (`X`) flood zones.
+> [!TIP]
+> **Try the Live App:** [**Launch FloodWise Demo ->**](https://floodwise-1091879164591.us-east1.run.app/)
+> Click **Try Demo Account** on the login screen or header to jump straight into a pre-seeded homeowner portfolio with 5 US properties spanning High (`AE`), Moderate (`X500`), and Low (`X`) flood zones.
 
 FloodWise is a full-stack PERN + TypeScript homeowner flood risk and insurance planning portal powered entirely by free, public federal APIs (FEMA NFHL, USGS 3DEP, OpenFEMA, National Weather Service, and OpenStreetMap Nominatim).
 
