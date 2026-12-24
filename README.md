@@ -7,7 +7,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Cloud%20Run%20Ready-2496ED?logo=docker&logoColor=white)](./Dockerfile)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981.svg)](./LICENSE)
 
-> **Live Demo:** `https://floodwise-demo.run.app` *(replace with your Cloud Run service URL after running `deploy/gcp-deploy.sh`)*  
+> **Live Demo:** `[https://floodwise-demo.run.app](https://floodwise-1091879164591.us-east1.run.app/)`
 > Click **Try Demo Account** on the login screen or header to jump directly into a pre-seeded homeowner portfolio with 5 US properties spanning High (`AE`), Moderate (`X500`), and Low (`X`) flood zones.
 
 FloodWise is a full-stack PERN + TypeScript homeowner flood risk and insurance planning portal powered entirely by free, public federal APIs (FEMA NFHL, USGS 3DEP, OpenFEMA, National Weather Service, and OpenStreetMap Nominatim).
